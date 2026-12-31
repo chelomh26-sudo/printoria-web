@@ -417,7 +417,7 @@ export default function CatalogoPublico() {
 
   const cartTotal = cart.reduce((s, c) => s + c.precio * c.qty, 0);
   const cartCount = cart.reduce((s, c) => s + c.qty, 0);
-  const phone = (config.whatsapp || '8341112949').replace(/\D/g, '');
+  const phone = (config.whatsapp || '528126018142').replace(/\D/g, '');
 
   useEffect(() => {
     const onScroll = () => setNavScrolled(window.scrollY > 50);
@@ -1000,7 +1000,7 @@ export default function CatalogoPublico() {
             <p style={{ color: '#8888aa', fontSize: 15, marginBottom: 28, maxWidth: 480, margin: '0 auto 28px' }}>
               Escríbeme y en menos de 24 horas te digo qué podemos hacer y a qué precio.
             </p>
-            <a href={`https://wa.me/${(config.whatsapp || '8341112949').replace(/\D/g, '')}?text=${encodeURIComponent('¡Hola Printoria! 🖨️ Tengo un negocio y me interesa ver cómo la impresión 3D puede ayudarme. ¿Podemos hablar?')}`}
+            <a href={`https://wa.me/${(config.whatsapp || '528126018142').replace(/\D/g, '')}?text=${encodeURIComponent('¡Hola Printoria! 🖨️ Tengo un negocio y me interesa ver cómo la impresión 3D puede ayudarme. ¿Podemos hablar?')}`}
               target="_blank" rel="noreferrer"
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: 10,

@@ -294,7 +294,7 @@ export default function Config() {
           <div className="grid grid-cols-2 gap-5">
             <div>
               <label className={lbl}>WhatsApp (con código de país)</label>
-              <input type="text" className={inp} placeholder="528341112949" value={form.whatsapp || ''}
+              <input type="text" className={inp} placeholder="528126018142" value={form.whatsapp || ''}
                 onChange={e => set('whatsapp', e.target.value)} />
               <p className="text-xs text-zinc-600 mt-1">52 + 10 dígitos (México)</p>
             </div>
@@ -310,7 +310,7 @@ export default function Config() {
             </div>
             <div>
               <label className={lbl}>Teléfono visible</label>
-              <input type="text" className={inp} placeholder="8341112949" value={form.telefono || ''}
+              <input type="text" className={inp} placeholder="8126018142" value={form.telefono || ''}
                 onChange={e => set('telefono', e.target.value)} />
             </div>
             <div>
